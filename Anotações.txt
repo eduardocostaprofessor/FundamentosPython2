@@ -1,0 +1,11 @@
+Criação de Cabeçalhos no programa
+Manhã
+Laços de Repetição
+    For, Menus
+    While
+    Criação de Menus
+
+Tarde: 
+Listas
+Funções **
+Limpar Terminal/ Funções
