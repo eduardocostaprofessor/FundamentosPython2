@@ -1,3 +1,4 @@
+Assuntos propostos para desenvolver no Sábado 28/12
 Criação de Cabeçalhos no programa
 Manhã
 Laços de Repetição
@@ -6,6 +7,9 @@ Laços de Repetição
     Criação de Menus
 
 Tarde: 
-Listas
+Listas (Se der tempo)
 Funções **
 Limpar Terminal/ Funções
+
+Criação de Menus no Console
+Exercícios diversos
